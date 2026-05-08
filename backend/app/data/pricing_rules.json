@@ -1,0 +1,12 @@
+{
+  "_comment": "MVP 报价规则占位。后续按真实价格表填充。base_per_sqm 元/平方米。",
+  "rules": [
+    {"window_type": "tri_slide", "base_per_sqm": 1200, "min_total": 2400},
+    {"window_type": "casement", "base_per_sqm": 1500, "min_total": 1800},
+    {"window_type": "fixed_casement", "base_per_sqm": 1800, "min_total": 3000}
+  ],
+  "addons": {
+    "premium_glass": 200,
+    "imported_hardware": 400
+  }
+}

@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+!.env.example
+!backend/.env.example
+backend/uploads/
+
+# Node
+node_modules/
+dist/
+.cache/
+.swc/
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/

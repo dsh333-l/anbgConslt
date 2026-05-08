@@ -1,0 +1,36 @@
+/* Claude.ai-inspired theme tokens. */
+:root {
+  --bg: #F5F4ED;
+  --surface: #FFFFFF;
+  --surface-alt: #FAF9F4;
+  --border: #E5E3D8;
+  --border-strong: #D6D3C4;
+  --text: #1F1E1B;
+  --text-muted: #6B6A65;
+  --text-faint: #9C9A92;
+  --accent: #C96442;
+  --accent-hover: #B5573A;
+  --accent-soft: #F4E3DA;
+  --user-bubble: #EDEBE0;
+}
+
+page, body, #app {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    'PingFang SC', 'Helvetica Neue', sans-serif;
+  font-size: 28px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+.serif {
+  font-family: ui-serif, 'Iowan Old Style', 'Apple Garamond', Georgia,
+    'Times New Roman', 'Songti SC', serif;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+button { font-family: inherit; }

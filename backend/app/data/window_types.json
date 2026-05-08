@@ -1,0 +1,23 @@
+{
+  "_comment": "MVP 三种主力窗型占位,后续按真实产品库填充",
+  "window_types": [
+    {
+      "id": "tri_slide",
+      "name": "三联推拉窗",
+      "scenes": ["客厅", "阳台"],
+      "specs": {"glass": "5+12A+5", "frame": "70 系列", "hardware": "国产五金"}
+    },
+    {
+      "id": "casement",
+      "name": "平开窗",
+      "scenes": ["卧室", "厨房", "卫生间"],
+      "specs": {"glass": "5+15A+5", "frame": "70 系列", "hardware": "国产五金"}
+    },
+    {
+      "id": "fixed_casement",
+      "name": "固定+平开组合窗",
+      "scenes": ["客厅", "卧室"],
+      "specs": {"glass": "5+15A+5", "frame": "75 系列", "hardware": "进口五金可选"}
+    }
+  ]
+}
