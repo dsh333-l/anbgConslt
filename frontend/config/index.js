@@ -1,7 +1,7 @@
 const path = require('path')
 
 const config = {
-  projectName: 'aipromo-frontend',
+  projectName: 'anbg-consult-frontend',
   date: '2026-04-26',
   designWidth: 750,
   deviceRatio: { 640: 2.34 / 2, 750: 1, 828: 1.81 / 2 },

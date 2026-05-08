@@ -1,9 +1,9 @@
-# aipromo-app
+# anbgConslt
 
 AI 门窗销售员 H5(Phase 1 MVP)。规格见 [PROJECT_SPEC.md](../PROJECT_SPEC.md)。
 
 ## 本地开发
-cd /Users/dongsihan/Desktop/abgpro/aipromo-app
+cd anbgConslt
 ### 后端 (FastAPI)
 ```bash
 cd backend
@@ -27,7 +27,7 @@ npm run dev:h5
 默认 http://127.0.0.1:10086,`/api` 已通过 webpack devServer 代理到后端 8000。
 
 ## 部署
-- 后端: DigitalOcean App Platform - `aipromo-backend`(Docker,见 `backend/Dockerfile`)
-- 前端: DigitalOcean App Platform - `aipromo-frontend`(Static Site,`npm run build:h5` 输出 `dist/`)
+- 后端: DigitalOcean App Platform - `anbg-consult-backend`(Docker,见 `backend/Dockerfile`)
+- 前端: DigitalOcean App Platform - `anbg-consult-frontend`(Static Site,`npm run build:h5` 输出 `dist/`)
 
 环境变量参考 `backend/.env.example` 和 `frontend/.env.production`。

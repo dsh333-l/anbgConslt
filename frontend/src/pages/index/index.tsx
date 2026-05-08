@@ -146,7 +146,7 @@ export default function Index() {
   return (
     <View className='page-chat'>
       <View className='topbar'>
-        <Text className='serif topbar-title'>睿铭门窗 · AI 销售顾问</Text>
+        <Text className='serif topbar-title'>安贝格门窗 · AI 咨询顾问</Text>
       </View>
 
       {!started ? (

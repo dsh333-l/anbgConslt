@@ -23,7 +23,7 @@ def start_session():
         "session_id": session_id,
         "state": session.state.value,
         # MVP Mock 开场白,后续 S1 由前端 UI 主导,不需要 LLM 介入。
-        "assistant_reply": "您好,我是睿铭门窗的销售顾问。先麻烦您拍一张洞口照片,我看完现场后按安贝格SOP帮您做需求分析。",
+        "assistant_reply": "您好,我是安贝格门窗的销售顾问。先麻烦您拍一张洞口照片,我看完现场后按安贝格SOP帮您做需求分析。",
     }
 
 

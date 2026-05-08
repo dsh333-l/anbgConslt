@@ -28,7 +28,7 @@ JIMENG_SCALE = float(os.getenv("JIMENG_SCALE", "0.7"))
 # DO Spaces
 DO_SPACES_KEY = os.getenv("DO_SPACES_KEY", "")
 DO_SPACES_SECRET = os.getenv("DO_SPACES_SECRET", "")
-DO_SPACES_BUCKET = os.getenv("DO_SPACES_BUCKET", "aipromo-images")
+DO_SPACES_BUCKET = os.getenv("DO_SPACES_BUCKET", "anbg-consult-images")
 DO_SPACES_REGION = os.getenv("DO_SPACES_REGION", "nyc3")
 DO_SPACES_ENDPOINT = os.getenv("DO_SPACES_ENDPOINT", "https://nyc3.digitaloceanspaces.com")
 

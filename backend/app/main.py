@@ -8,7 +8,7 @@ from fastapi.staticfiles import StaticFiles
 from app import config
 from app.api import session, chat, upload, render, lead
 
-app = FastAPI(title="aipromo-backend", version="0.1.0")
+app = FastAPI(title="anbg-consult-backend", version="0.1.0")
 
 # MVP 阶段允许任意来源,部署后再收紧到前端域名。
 app.add_middleware(
@@ -30,7 +30,7 @@ app.mount("/uploads", StaticFiles(directory=config.UPLOAD_DIR), name="uploads")
 
 @app.get("/")
 def root():
-    return {"service": "aipromo-backend", "status": "ok"}
+    return {"service": "anbg-consult-backend", "status": "ok"}
 
 
 @app.get("/healthz")

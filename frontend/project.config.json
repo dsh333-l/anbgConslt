@@ -1,7 +1,7 @@
 {
   "miniprogramRoot": "dist/",
-  "projectname": "aipromo-frontend",
-  "description": "AI 门窗销售员",
+  "projectname": "anbg-consult-frontend",
+  "description": "安贝格门窗 AI 咨询顾问",
   "appid": "touristappid",
   "setting": {
     "urlCheck": true,
